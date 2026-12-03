@@ -1,7 +1,7 @@
 {
   "package": "com.parami.videosub",
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "certSha256": "9f74ea087b495da90134b6986cb6e19660cce0fc4e48c3741167d39c8bcef152",
-  "apkUrl": "https://github.com/ziyinpromax/parami-video-sub/releases/download/v1.0.1/ParamiVideoSub.apk"
+  "apkUrl": "https://github.com/ziyinpromax/parami-video-sub/releases/download/v1.0.2/ParamiVideoSub.apk"
 }
